@@ -21,4 +21,16 @@ public partial class LoginPage : ContentPage
 		await Navigation.PushAsync(new MainPage(username));
 
     }
+
+    private void onBoxCheckChanged(object sender, CheckedChangedEventArgs e)
+    {
+		if (e.Value)
+		{
+			getPass.IsPassword = false;
+        }
+		else
+		{
+			getPass.IsPassword = true;
+        }
+    }
 }

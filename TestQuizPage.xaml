@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ReviewIT.TestQuizPage"
+             Title="Test Quiz Page"
+             BackgroundColor="White">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="20">
+
+            <Label x:Name="InfoLbl"
+                   Text="Test your knowledge!"
+                   FontSize="24"
+                   HorizontalTextAlignment="Center"
+                   FontAttributes="Bold"
+                   TextColor="#333333"/>
+
+            <Frame x:Name="TestQuizFrame" 
+                   BackgroundColor="#F5F5F5" 
+                   CornerRadius="15" 
+                   HasShadow="True"
+                   Padding="20"
+                   BorderColor="Transparent">
+                <VerticalStackLayout Spacing="15">
+
+                    <Label x:Name="QuizCountLbl"
+                           FontSize="28"
+                           FontAttributes="Bold"
+                           TextColor="Black"/>
+
+                    <Label x:Name="ScoreLbl"
+                           FontSize="20"
+                           TextColor="#666666"/>
+
+                    <BoxView HeightRequest="1" Color="#D0D0D0" HorizontalOptions="Fill"/>
+
+                    <Label x:Name="QuizLbl"
+                           FontSize="24"
+                           TextColor="Black"
+                           Margin="0,10"
+                           HorizontalTextAlignment="Center"/>
+
+                    <Entry x:Name="AnswerEntry"
+                           Placeholder="Type your answer here"
+                           FontSize="20"
+                           TextColor="Black"
+                           BackgroundColor="White"
+                           HorizontalTextAlignment="Center"
+                           Margin="0,10"/>
+
+                    <VerticalStackLayout Spacing="10">
+
+                        <Button Text="Submit"
+                                Clicked="OnSubmitQuiz"
+                                BackgroundColor="#512BD4"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="10"
+                                HeightRequest="50"/>
+
+                        <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                            <Button Grid.Column="0"
+                                    Text="Previous"
+                                    Clicked="OnPreviousQuiz"
+                                    BackgroundColor="#512BD4"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    HeightRequest="50"/>
+
+                            <Button Grid.Column="1"
+                                    Text="Skip"
+                                    Clicked="OnSkipQuiz"
+                                    BackgroundColor="#512BD4"
+                                    TextColor="White"
+                                    CornerRadius="10"
+                                    HeightRequest="50"/>
+                        </Grid>
+
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+            </Frame>
+
+            <Button Text="Return" 
+                    Clicked="OnReturn"
+                    BackgroundColor="#512BD4"
+                    TextColor="White"
+                    CornerRadius="10"
+                    HeightRequest="50"
+                    Margin="0,20"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

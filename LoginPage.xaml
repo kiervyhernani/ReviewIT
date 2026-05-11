@@ -21,13 +21,30 @@
         <Entry
             x:Name="getPass"
             Placeholder="Password"
+            IsPassword="True"
             FontSize="14"/>
 
+        <HorizontalStackLayout>
+            <Label
+                 Text="Show Password"
+                 FontSize="14"
+                HorizontalOptions="End"
+                VerticalOptions="Center"/>
+
+
+            <CheckBox
+                 x:Name="ShowPass"
+                 IsChecked="False"
+                 CheckedChanged="onBoxCheckChanged"
+                 HorizontalOptions="End"
+                 VerticalOptions="Center"/>
+        </HorizontalStackLayout>
+
         <Button
-            x:Name="loginBtn"
-            Text="Login"
-            FontSize="14"
-            Clicked="onClickLogin"/>
+             x:Name="loginBtn"
+             Text="Login"
+             FontSize="14"
+             Clicked="onClickLogin"/>
 
     </VerticalStackLayout>
 </ContentPage>

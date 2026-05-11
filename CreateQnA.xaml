@@ -27,8 +27,8 @@
                 Clicked="OnCreateQuestions"/>
 
             <Button
-                Text="My Library"
-                Clicked="GoToLibrary"/>
+                Text="Return"
+                Clicked="OnReturn"/>
 
         </VerticalStackLayout>
     </ScrollView>

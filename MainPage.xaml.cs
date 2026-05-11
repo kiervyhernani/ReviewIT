@@ -21,5 +21,10 @@ namespace ReviewIT
         {
             await Navigation.PushAsync(new LibraryPage());
         }
+
+        private async void GoToTestQuiz(object sender, EventArgs e)
+        {
+            await Navigation.PushAsync(new TestQuizPage());
+        }
     }
 }

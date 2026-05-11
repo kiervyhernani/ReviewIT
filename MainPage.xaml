@@ -32,6 +32,10 @@
                 Text="My Library"
                 Clicked="GoToYourLibrary"/>
 
+            <Button
+                Text="Test Quiz"
+                Clicked="GoToTestQuiz"/>
+
         </VerticalStackLayout>
     </ScrollView>
 

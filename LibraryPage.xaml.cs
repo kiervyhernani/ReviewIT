@@ -39,7 +39,6 @@ public partial class LibraryPage : ContentPage
 
     private async void OnReturn(object sender, EventArgs e)
     {
-        
         await Navigation.PopAsync();
     }
 }

@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\testquizpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:testquizpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\testquizpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:testquizpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\quizresultspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:quizresultspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\quizresultspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:quizresultspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:globalxmlns.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:createqna.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\questiondetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:questiondetailpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|c:\\users\\cruzp\\source\\repos\\reviewit-finalproject\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FDAEB73-8EBC-4772-BF85-1A0C33BF8EC1}|ReviewIT.csproj|solutionrelative:mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\LoginPage.xaml.cs",
+              "RelativeToolTip": "LoginPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAjwCAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:42:09.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "LoginPage.xaml",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\LoginPage.xaml",
+              "RelativeToolTip": "LoginPage.xaml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T06:39:03.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestQuizPage.xaml",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\TestQuizPage.xaml",
+              "RelativeDocumentMoniker": "TestQuizPage.xaml",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\TestQuizPage.xaml",
+              "RelativeToolTip": "TestQuizPage.xaml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T04:30:04.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestQuizPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\TestQuizPage.xaml.cs",
+              "RelativeDocumentMoniker": "TestQuizPage.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\TestQuizPage.xaml.cs",
+              "RelativeToolTip": "TestQuizPage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAuwCcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:33:02.176Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuizResultsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuizResultsPage.xaml.cs",
+              "RelativeDocumentMoniker": "QuizResultsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuizResultsPage.xaml.cs",
+              "RelativeToolTip": "QuizResultsPage.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAwwBUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:01:38.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MainPage.xaml.cs",
+              "RelativeToolTip": "MainPage.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBoAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T06:17:58.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QuizResultsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuizResultsPage.xaml",
+              "RelativeDocumentMoniker": "QuizResultsPage.xaml",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuizResultsPage.xaml",
+              "RelativeToolTip": "QuizResultsPage.xaml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T06:01:18.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MainPage.xaml",
+              "RelativeDocumentMoniker": "MainPage.xaml",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MainPage.xaml",
+              "RelativeToolTip": "MainPage.xaml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T06:17:51.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GlobalXmlns.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\GlobalXmlns.cs",
+              "RelativeDocumentMoniker": "GlobalXmlns.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\GlobalXmlns.cs",
+              "RelativeToolTip": "GlobalXmlns.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:27:55.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateQnA.xaml",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\CreateQnA.xaml",
+              "RelativeDocumentMoniker": "CreateQnA.xaml",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\CreateQnA.xaml",
+              "RelativeToolTip": "CreateQnA.xaml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAwB4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-11T04:27:55.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CreateQnA.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\CreateQnA.xaml.cs",
+              "RelativeDocumentMoniker": "CreateQnA.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\CreateQnA.xaml.cs",
+              "RelativeToolTip": "CreateQnA.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowCUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:27:55.487Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "QuestionDetailPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuestionDetailPage.xaml.cs",
+              "RelativeDocumentMoniker": "QuestionDetailPage.xaml.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\QuestionDetailPage.xaml.cs",
+              "RelativeToolTip": "QuestionDetailPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:27:55.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MauiProgram.cs",
+              "ToolTip": "C:\\Users\\cruzp\\source\\repos\\ReviewIT-FinalProject\\MauiProgram.cs",
+              "RelativeToolTip": "MauiProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T04:27:55.472Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1329,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

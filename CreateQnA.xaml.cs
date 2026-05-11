@@ -33,8 +33,8 @@ public partial class CreateQnA : ContentPage
         
     }
 
-    private async void GoToLibrary(object sender, EventArgs e)
+    private async void OnReturn(object sender, EventArgs e)
     {
-		await Navigation.PushAsync(new LibraryPage());
+        await Navigation.PopAsync();
     }
 }

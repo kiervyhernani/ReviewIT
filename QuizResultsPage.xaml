@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ReviewIT.QuizResultsPage"
+             Title="Quiz Overview"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Padding="20" Spacing="15">
+        <Label x:Name="FinalScoreLbl" 
+               FontSize="24" 
+               FontAttributes="Bold" 
+               HorizontalTextAlignment="Center"     
+               TextColor="Black"/>
+
+        <CollectionView x:Name="ResultsList" HeightRequest="450">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Frame Margin="0,5" Padding="15" CornerRadius="10" BackgroundColor="#F9F9F9">
+                        <VerticalStackLayout Spacing="5">
+                            <Label Text="{Binding QuestionText}" FontAttributes="Bold" FontSize="16" TextColor="Black"/>
+                            <Label Text="{Binding CorrectAnswer, StringFormat='Correct: {0}'}" TextColor="Green" />
+                            <Label Text="{Binding UserAnswer, StringFormat='Your Answer: {0}'}" 
+                                   TextColor="{Binding StatusColor}"/>
+                        </VerticalStackLayout>
+                    </Frame>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Button Text="Back to Home"
+                x:Name="HomeBtn"
+                Clicked="OnGoHome" 
+                BackgroundColor="#512BD4" 
+                TextColor="White" 
+                CornerRadius="10" 
+                HeightRequest="50"/>
+    </VerticalStackLayout>
+</ContentPage>

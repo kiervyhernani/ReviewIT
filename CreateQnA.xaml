@@ -22,6 +22,18 @@
                 x:Name="getAnswer"
                 Placeholder="Enter your Answer here"/>
 
+            <Picker 
+                x:Name="questionDifficulty"
+                Title="Select Difficulty">
+
+                <Picker.Items>
+                    <x:String>Easy</x:String>
+                    <x:String>Medium</x:String>
+                    <x:String>Hard</x:String>
+                </Picker.Items>
+
+            </Picker>
+
             <Button
                 Text="Create"
                 Clicked="OnCreateQuestions"/>

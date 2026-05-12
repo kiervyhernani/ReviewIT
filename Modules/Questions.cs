@@ -10,5 +10,6 @@ namespace ReviewIT.Modules
     {
         public string question {  get; set; }
         public string answer { get; set; }
+        public string difficulty { get; set; }
     }
 }

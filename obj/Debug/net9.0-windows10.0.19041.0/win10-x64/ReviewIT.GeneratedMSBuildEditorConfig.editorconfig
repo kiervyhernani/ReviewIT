@@ -1,7 +1,5 @@
 is_global = true
 build_property.TargetFramework = net9.0-windows10.0.19041.0
-build_property.TargetFrameworkIdentifier = .NETCoreApp
-build_property.TargetFrameworkVersion = v9.0
 build_property.TargetPlatformMinVersion = 10.0.17763.0
 build_property.UsingMicrosoftNETSdkWeb = 
 build_property.ProjectTypeGuids = 9A19103F-16F7-4668-BE54-9A1E7A4F7556
@@ -10,7 +8,7 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = ReviewIT
-build_property.ProjectDir = C:\Users\cruzp\source\repos\ReviewIT-FinalProject\
+build_property.ProjectDir = C:\Users\Kiervy\Source\Repos\ReviewIT\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.CsWinRTAotOptimizerEnabled = true
@@ -24,67 +22,67 @@ build_property.CsWinRTUseWindowsUIXamlProjections = false
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/App.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/AppShell.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/CreateQnA.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/CreateQnA.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.CreateQnA.xaml
 build_metadata.AdditionalFiles.TargetPath = CreateQnA.xaml
 build_metadata.AdditionalFiles.RelativePath = CreateQnA.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/LibraryPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/LibraryPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.LibraryPage.xaml
 build_metadata.AdditionalFiles.TargetPath = LibraryPage.xaml
 build_metadata.AdditionalFiles.RelativePath = LibraryPage.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/LoginPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/LoginPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.LoginPage.xaml
 build_metadata.AdditionalFiles.TargetPath = LoginPage.xaml
 build_metadata.AdditionalFiles.RelativePath = LoginPage.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/MainPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/QuestionDetailPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/QuestionDetailPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.QuestionDetailPage.xaml
 build_metadata.AdditionalFiles.TargetPath = QuestionDetailPage.xaml
 build_metadata.AdditionalFiles.RelativePath = QuestionDetailPage.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/QuizResultsPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/QuizResultsPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.QuizResultsPage.xaml
 build_metadata.AdditionalFiles.TargetPath = QuizResultsPage.xaml
 build_metadata.AdditionalFiles.RelativePath = QuizResultsPage.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/Resources/Styles/Colors.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/Resources/Styles/Styles.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
 
-[C:/Users/cruzp/source/repos/ReviewIT-FinalProject/TestQuizPage.xaml]
+[C:/Users/Kiervy/Source/Repos/ReviewIT/TestQuizPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = ReviewIT.TestQuizPage.xaml
 build_metadata.AdditionalFiles.TargetPath = TestQuizPage.xaml

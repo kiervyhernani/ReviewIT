@@ -28,6 +28,18 @@
             </CollectionView.ItemTemplate>
         </CollectionView>
 
+        <Picker x:Name="difficultyPicker"
+                Title="Filter by Difficulty"
+                SelectedIndexChanged="difficultyPicker_SelectedIndexChanged">
+
+            <Picker.Items>
+                <x:String>All</x:String>
+                <x:String>Easy</x:String>
+                <x:String>Medium</x:String>
+                <x:String>Hard</x:String>
+            </Picker.Items>
+        </Picker>
+        
         <Button Text="Return" Clicked="OnReturn"/>
 
     </VerticalStackLayout>

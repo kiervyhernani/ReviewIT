@@ -19,10 +19,21 @@ public partial class CreateQnA : ContentPage
 			return;
 		}
 
+        // Check difficulty first
+        if (questionDifficulty.SelectedItem == null)
+        {
+            await DisplayAlert("Error", "Please select difficulty.", "OK");
+
+            return;
+        }
+
         Questions newQnA = new Questions
         {
             question = getQuestion.Text,
-            answer = getAnswer.Text
+            answer = getAnswer.Text,
+
+            // SAVE DIFFICULTY
+            difficulty = questionDifficulty.SelectedItem.ToString()
         };
 
         AppData.ListOfQnA.Add(newQnA);

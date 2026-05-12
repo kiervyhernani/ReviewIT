@@ -5,6 +5,7 @@ namespace ReviewIT;
 
 public partial class LibraryPage : ContentPage
 {
+    private ObservableCollection<Questions> allQuestions;
     public LibraryPage()
     {
         InitializeComponent();
@@ -17,6 +18,9 @@ public partial class LibraryPage : ContentPage
         
         if (AppData.ListOfQnA != null)
         {
+            // Store all questions
+            allQuestions = AppData.ListOfQnA;
+
             displayLibrary.ItemsSource = AppData.ListOfQnA;
         }
     }
@@ -40,5 +44,32 @@ public partial class LibraryPage : ContentPage
     private async void OnReturn(object sender, EventArgs e)
     {
         await Navigation.PopAsync();
+    }
+
+    // FILTER METHOD
+    private void difficultyPicker_SelectedIndexChanged(object sender, EventArgs e)
+    {
+        // Prevent crash if nothing selected
+        if (difficultyPicker.SelectedItem == null)
+            return;
+
+        // Get selected difficulty
+        string selectedDifficulty = difficultyPicker.SelectedItem.ToString();
+
+        // Show all questions
+        if (selectedDifficulty == "All")
+        {
+            displayLibrary.ItemsSource = allQuestions;
+        }
+        else
+        {
+            // Filter questions
+            var filteredQuestions = allQuestions
+                .Where(q => q.difficulty == selectedDifficulty)
+                .ToList();
+
+            // Display filtered questions
+            displayLibrary.ItemsSource = filteredQuestions;
+        }
     }
 }
